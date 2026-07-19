@@ -106,7 +106,7 @@ Frontend runs at `http://localhost:3000`.
 5. Go back to Render and update `CLIENT_URL` to this Vercel URL, then redeploy the backend
    so CORS allows requests from your live frontend.
 
-#### Vercel URL - https://task-manager-app-psi-lemon.vercel.app/login
+#### Vercel URL - https://task-manager-app-psi-lemon.vercel.app/
 
 ## Testing the deployed app
 
